@@ -1,0 +1,25 @@
+# 排除超大文件
+*.pptx
+*.ppt
+*.gif
+*.mp4
+
+# 排除嵌套的 Git 仓库
+mujoco-simulink-blockset/
+
+# 排除 Codex 及 AI 生成的临时内容
+.codex_ppt_build/
+*codex*
+native_candidate*
+
+# 排除备份和副本
+*副本*
+*copy*
+*backup*
+
+# MATLAB 自动生成的垃圾缓存
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.m~
